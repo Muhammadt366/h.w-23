@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            #myElement {
+                border: 1px solid #ff0000;
+                width: 100px;
+                height: 100px;
+            }
+
+        </style>
+        <meta charset="UTF-8">
+    </head>
+    <body>
+       <h2>Change font color of html element in javascript</h2>
+       <div id="myElement">Hello</div> 
+       <br>
+       <button type="button" onclick="changeFontColor()">click me</button>
+         <script>
+                function changeFontColor() {
+                 document.getElementById("myElement").style.color = "purple";
+                }
+        </script>
+    </body>
+    </html>
